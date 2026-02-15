@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Celebration 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Night sky -->
+  <canvas id="sky"></canvas>
+
+  <!-- YouTube music -->
+  <iframe
+    id="ytPlayer"
+    width="0"
+    height="0"
+    src=""
+    allow="autoplay; encrypted-media"
+    allowfullscreen>
+  </iframe>
+
+  <!-- Name input form -->
+  <div id="formBox">
+    <h2>🎂 Enter Your Name</h2>
+    <input type="text" id="nameInput" placeholder="Your Name">
+    <br>
+    <button onclick="startWish()">Celebrate 🎉</button>
+  </div>
+
+  <!-- Birthday wishes -->
+  <div id="wishBox">
+    <h1 id="wishText"></h1>
+    <p id="dateText"></p>
+
+    <!-- Stylish Neon Clock -->
+    <canvas id="clockCanvas" width="200" height="200"></canvas>
+
+    <div id="messageBox"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
